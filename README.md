@@ -8,7 +8,7 @@ Aqui, tecnologia, magia, ciência, entidades ancestrais, civilizações alieníg
 
 #📖 Sobre
 
-Vertigma é um projeto independente de construção de universo (Worldbuilding) inspirado pela grandiosidade de franquias como Marvel, DC, Invincible, The Boys, One Piece, Star Wars e muitas outras, mas com identidade própria.
+Vertigma é um projeto independente de construção de universo (Worldbuilding) inspirado pela grandiosidade de franquias como Marvel, DC, Invincible, The Boys, Star Wars e muitas outras, mas com identidade própria.
 
 O objetivo é criar um universo vivo, onde cada personagem, organização, planeta e evento possui propósito dentro de uma história maior.
 
