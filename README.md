@@ -18,40 +18,72 @@ O objetivo é criar um universo vivo, onde cada personagem, organização, plane
 🦹 Vilões
 
 ⚖️ Anti-heróis
+
 👥 Equipes
+
 🏢 Organizações secretas
+
 👑 Impérios Galácticos
+
 🌍 Planetas
+
 🌠 Galáxias
+
 🕳️ Dimensões
+
 ⏳ Linhas do tempo
+
 🧬 Espécies inteligentes
+
 ⚙️ Tecnologias futuristas
+
 📜 Relíquias ancestrais
+
 ✨ Sistemas de poderes
+
 👁️ Entidades cósmicas
+
 ⚔️ Grandes guerras
 
 # 📂 Estrutura do Repositório
 📁 Characters/
+
 📁 Villains/
+
 📁 Heroes/
+
 📁 Teams/
+
 📁 Organizations/
+
 📁 Species/
+
 📁 Powers/
+
 📁 Technologies/
+
 📁 Artifacts/
+
 📁 Locations/
+
 📁 Planets/
+
 📁 Galaxies/
+
 📁 Dimensions/
+
 📁 Multiverse/
+
 📁 Timeline/
+
 📁 Events/
+
 📁 Lore/
+
 📁 Concepts/
+
 📁 Images/
+
 📁 Documents/
 
 #🎯 Objetivos
