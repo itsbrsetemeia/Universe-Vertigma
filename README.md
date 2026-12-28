@@ -14,7 +14,9 @@ O objetivo é criar um universo vivo, onde cada personagem, organização, plane
 
 # 🌌 O que existe neste universo?
 🦸 Heróis
+
 🦹 Vilões
+
 ⚖️ Anti-heróis
 👥 Equipes
 🏢 Organizações secretas
