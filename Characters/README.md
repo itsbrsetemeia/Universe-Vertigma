@@ -13,6 +13,7 @@ Este diretório contém todos os personagens do Universo Vertigma, organizados p
 | [Anti Heros](Anti%20Heros%20/) | Anti-heróis — personagens com métodos questionáveis mas motivações nobres |
 | [Anti Villains](Anti%20Villains/) | Anti-vilões — personagens na zona cinzenta entre bem e mal |
 | [Entities](Entities%20/) | Entidades cósmicas — seres que existem acima da compreensão mortal |
+| [Civilians](Civilians/README.md) | Civis — personagens sem atividade heroica atual, incluindo empresários, profissionais e pessoas comuns |
 
 ---
 
@@ -21,7 +22,7 @@ Este diretório contém todos os personagens do Universo Vertigma, organizados p
 ### Heróis
 
 | Nome | Codinome | Nacionalidade | Subcategoria |
-|------|----------|---------------|-------------|
+|------|----------|---------------|--------------|
 | Kaelen Vance | O Pêndulo | Australiano | [Hero](Hero%20/) |
 | Aristeus | O Homem de Ouro | Grega | [Hero](Hero%20/) |
 | Kael Solis | Wonder Boy — O Filho do Sol | Australiana | [Hero](Hero%20/) |
@@ -33,7 +34,7 @@ Este diretório contém todos os personagens do Universo Vertigma, organizados p
 ### Vilões
 
 | Nome | Codinome | Nacionalidade | Subcategoria |
-|------|----------|---------------|-------------|
+|------|----------|---------------|--------------|
 | Dr. Kaelen Thorne | O Silêncio Entrópico | Polonês | [Villains](Villains/) |
 | Adrian Vale | Dominus — O Homem que Quis Ser Maior que Deus | V-202 — Universo Principal | [Villains](Villains/) |
 | Desconhecido | O Absoluto | Desconhecida — V-023 | [Villains](Villains/) |
@@ -42,7 +43,7 @@ Este diretório contém todos os personagens do Universo Vertigma, organizados p
 ### Anti-Heróis
 
 | Nome | Codinome | Origem | Subcategoria |
-|------|----------|--------|-------------|
+|------|----------|--------|--------------|
 | Heitor Almeida Cruz | Porvir | Brasileiro — Universo V-202 | [Anti Heros](Anti%20Heros%20/) |
 | Desconhecido (Sujeito R-0) | Réplico | Desconhecida — Universo V-202 | [Anti Heros](Anti%20Heros%20/) |
 | Naiara Voss | Índice | Diálica — Universo Ø / D | [Anti Heros](Anti%20Heros%20/) |
@@ -54,18 +55,24 @@ Este diretório contém todos os personagens do Universo Vertigma, organizados p
 ### Anti-Vilões
 
 | Nome | Codinome | Nacionalidade | Subcategoria |
-|------|----------|---------------|-------------|
+|------|----------|---------------|--------------|
 | Vespera Thorne | A Tecelã de Sombras | Italiana | [Anti Villains](Anti%20Villains/) |
 | Ícaro Vellum | Reflexo Negro | Brasileiro | [Anti Villains](Anti%20Villains/) |
-| Asterion | Equinox | Desconhecida | [Anti Villains](Anti%20Villains/) |
+| Asterion Equinox | — | Desconhecida | [Anti Villains](Anti%20Villains/) |
 
 ### Entidades
 
 | Nome | Codinome | Nacionalidade | Subcategoria |
-|------|----------|---------------|-------------|
+|------|----------|---------------|--------------|
 | Aion | O Guardião do Fluxo | Desconhecida | [Entities](Entities%20/) |
 | Apolysis | A Redenção | V-202 — Universo Principal | [Entities](Entities%20/) |
 | Apóleia | A Perdição | V-202 — Universo Principal | [Entities](Entities%20/) |
+
+### Civis
+
+| Nome | Codinome histórico | Nacionalidade | Subcategoria |
+|------|--------------------|---------------|--------------|
+| [Victor Aldren Sterling](Civilians/Victor%20Aldren%20Sterling/README.md) | CHRONARCH — aposentado | Suíça | [Civilians](Civilians/README.md) |
 
 ---
 
