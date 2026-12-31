@@ -1,23 +1,29 @@
 # Fraquezas e Limitações
 
-A principal vulnerabilidade de Dominus é a insatisfação. Cada conquista revela uma nova camada de insuficiência; sua evolução amplia o que consegue fazer, mas não cura o medo de voltar a ser impotente. Ele confunde expansão com segurança e trata qualquer limite como algo que deve ser removido.
+Dominus não é invulnerável, embora sua classificação como ameaça de nível Ômega o torne perigoso em confronto direto. Suas limitações nascem da combinação entre uma estrutura dimensional de capacidade finita, o custo progressivo do pacto e a tendência de Elias a confundir controle com segurança.
 
-## Limitações dos poderes
+## Erosão afetiva e insaciabilidade
 
-O domínio evolutivo exige que Adrian sobreviva ao primeiro contato com uma ameaça. Ele pode aprender com danos e desafios, mas não prevê fenômenos inteiramente novos nem se adapta a tudo de forma instantânea. Adversários que variam as condições, agem em simultâneo ou não repetem o mesmo padrão podem impedir que ele transforme o confronto em uma sequência controlada de testes.
+Cada uso do Abismo Interno desgasta a memória afetiva e a saciedade biológica de Elias. Memórias sensoriais e vínculos relacionados às motivações que o levaram a buscar poder podem se deteriorar. O efeito não equivale à perda da alma, e não há restauração automática estabelecida. A erosão ameaça separar o homem de suas razões, mesmo quando a ambição continua ativa.
 
-O Roubo de Potencial cobra consequências das vítimas e deixa ecos das possibilidades não vividas dentro de Adrian. Esses ecos podem trazer experiências, arrependimentos e vidas que ele não escolheu. A quantidade que pode acumular e os limites exatos dessa capacidade permanecem em aberto; não se deve tratá-la como fonte infinita ou sem efeitos psicológicos.
+A saciedade também diminui. Quanto mais energia Dominus absorve, maior pode se tornar a fome estrutural que o acompanha. Uma reserva maior amplia suas opções, mas não lhe garante satisfação; a urgência de absorver mais pode levá-lo a assumir riscos crescentes.
 
-A Vontade Absoluta depende da coerência interna de Adrian. Quando seus valores entram em conflito — por exemplo, proteger uma criança ou preservar um projeto de dominação — sua convicção pode se dividir e a realidade deixa de responder com precisão. A aura também tem alcance limitado: pressiona mentes vulneráveis, mas não elimina a vontade de pessoas determinadas, treinadas ou protegidas.
+## Limites do Abismo Interno
 
-A regeneração adaptativa consome potencial roubado ou energia pactária. Ferimentos graves e recursos insuficientes podem reduzir sua capacidade de recuperação. Sua força transcendente e seu intelecto estratégico são formidáveis, mas não o tornam invulnerável, onisciente ou infalível.
+O Abismo tem capacidade finita. A ficha associa seu limite à escala de Planck, mas não fornece uma medida operacional exata para cargas de tipos diferentes. Elias não pode presumir que matéria, seres ou energia serão armazenados sem custo ou sem limite. Tentar absorver um ataque catastrófico pode sobrecarregar a dobra e causar vazamento, expondo o ambiente ao frio entrópico, a distorções gravitacionais e à decadência de objetos próximos.
 
-## O Abismo Interno
+Absorção e aprisionamento dependem da abertura somática da estrutura e de a carga ser efetivamente contida. A dobra não funciona como defesa automática. A energia armazenada é um recurso consumível: regeneração e outras manifestações podem reduzir a reserva disponível. Caso falte energia, sua capacidade de recuperação diminui.
 
-O Abismo absorve matéria e energia sob condições e pode servir para armazenar, capturar ou aprisionar, mas suas condições operacionais, capacidade e regras de saída ainda não foram estabelecidas. A estrutura abriga uma consciência ancestral independente, provisoriamente chamada O Prisioneiro do Abismo, capaz de projetar tentáculos e interferir. Adrian não sabe que essa consciência existe como vontade própria e, portanto, não pode avaliar conscientemente todos os riscos que ela representa. A natureza, os objetivos, as limitações e a possibilidade de libertação da entidade permanecem decisões de cânone em aberto.
+## Adaptação e capacidades físicas
 
-## O pacto
+A adaptação do organismo pactário é gradual, não uma resposta instantânea ou perfeita a qualquer ameaça. Força e resistência sobre-humanas não significam imunidade a dano. A manipulação gravitacional tampouco oferece controle ilimitado do espaço; alcance e efeitos dependem da energia mobilizada e da estabilidade do Abismo.
 
-Cebryn Aster conserva termos que Adrian não conhece por completo. O preço, as cláusulas e as consequências específicas do pacto ainda não foram definidos; não se deve presumir que envolvam a alma, um pagamento automático ou qualquer moeda específica. O aviso do tio sobre o preço do poder é uma memória moral importante para Adrian, não uma confirmação dos termos do contrato.
+Os tentáculos não euclidianos são manifestações associadas a Vael'thura, não prova de que Dominus comande integralmente a entidade. Enquanto a dobra está fechada, ela não pode escapar por conta própria; sua saída exige que Elias deseje abrir o Abismo. Essa condição não elimina o risco de desconhecer a presença que ele abriga nem as consequências de uma abertura voluntária.
 
-Não há uma única fraqueza que garanta a derrota de Dominus. Seus limites surgem da combinação entre recursos, coerência interna, riscos do Abismo e relações que ele tenta converter em propriedade; explorá-los pode criar oportunidades, mas não determina por si só o desfecho.
+## Vulnerabilidades de caráter e do pacto
+
+Elias evita o caos e o improviso e tende a confiar demais em planejamento, riqueza e leitura estratégica. Situações que escapam aos seus modelos podem induzi-lo a forçar controle em vez de rever premissas. Essa característica pode ser explorada em uma história, mas não é uma fraqueza automática que determine o resultado de um combate.
+
+Cebryn Aster ainda oculta intenções e cláusulas do pacto. O preço real já estabelecido é a erosão da memória afetiva e da saciedade biológica a cada uso do Abismo; não se deve substituí-lo por pagamento em almas ou afirmar outras cobranças específicas sem nova decisão canônica.
+
+Não existe uma vulnerabilidade única que garanta a derrota de Dominus. Oportunidades para enfrentá-lo surgem da sobrecarga, do consumo de recursos, do custo crescente e de decisões tomadas sob incerteza — fatores que podem gerar conflito sem reduzir sua ameaça a um truque simples.
