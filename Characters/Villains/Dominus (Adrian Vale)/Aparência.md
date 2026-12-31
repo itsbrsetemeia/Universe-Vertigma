@@ -1,21 +1,17 @@
 # Aparência
 
-## Adrian Vale antes do pacto
+## Elias Vance
 
-Adrian é um homem de nacionalidade ainda não definida, alto e robusto, com 1,92 m de altura e aproximadamente 108 kg. Seu porte é atlético e imponente, sem depender de uma aparência monstruosa. Tem cabelos pretos com alguns fios grisalhos e olhos azuis. Antes do pacto, mantém uma apresentação cuidadosamente elegante: ternos escuros feitos sob medida, camisas impecáveis e acessórios discretos de luxo.
+Elias aparenta ter 48 anos, mede 1,92 m e pesa cerca de 108 kg. Sua presença é imponente sem depender de deformidades ou de uma aparência monstruosa. O cabelo é negro, com fios grisalhos concentrados nas têmporas; seus olhos eram originalmente azuis. Ao usar as capacidades do Abismo, pode surgir neles um brilho dourado discreto e fugidio — não uma mudança permanente para olhos negros.
 
-Seu estilo comunica riqueza e autoridade sem ostentação aberta. Adrian prefere parecer inevitável, não extravagante; quer que as pessoas percebam que ele poderia comprar tudo à sua volta sem precisar anunciar isso.
+A temperatura corporal de Elias gira em torno de 28 °C. Em ambientes frios, seu hálito não forma vapor, um detalhe que denuncia a alteração pactária a quem observa de perto. O corpo continua reconhecivelmente humano, mas parece reter menos calor do que deveria.
 
-## Dominus após o pacto
+## Vestuário
 
-O pacto preserva sua forma humana, mas altera sinais sutis do corpo. A pele torna-se mais pálida e apresenta linhas escuras muito finas, semelhantes a rachaduras preenchidas por ouro. Seus olhos ficam completamente negros, com um brilho dourado estreito no centro, que se intensifica discretamente quando ativa os poderes.
+Dominus prefere ternos escuros sob medida, de corte rigoroso e aparência cara, sem placas ostensivas ou armadura convencional. Os tecidos incorporam microfios de contenção, discretos na superfície, destinados a reduzir danos e manter as roupas funcionais quando o Abismo se manifesta. A elegância é também uma forma de controle: ele evita parecer improvisado, vulnerável ou deslocado.
 
-Ele veste um sobretudo estruturado em preto, grafite e dourado, com placas leves nos ombros e no peito. Não é uma armadura convencional: funciona como uma interface pactária que reorganiza a forma conforme Adrian aprende com ataques e desafios. O símbolo associado a Dominus é uma coroa incompleta formada por três linhas, sinal de um domínio que nunca considera concluído.
+## Manifestação do Abismo Interno
 
-## Manifestação do Abismo
+O Abismo Interno está ancorado na região abdominal. Quando Elias o abre, a dobra pode se manifestar somaticamente como uma abertura impossível, não como ferida comum nem como buraco negro astrofísico. A imagem sugere uma profundidade que não cabe no espaço ao redor e uma fronteira que parece dobrar a percepção.
 
-Quando ativa o Abismo Interno, uma abertura escura pode surgir na região abdominal. Ela não é uma ferida anatômica nem um buraco negro astrofísico: parece uma dobra para um espaço sem profundidade visível. Sua aparência comunica contenção e ameaça sem transformar Adrian permanentemente em um monstro.
-
-## Efeitos da Vontade Absoluta
-
-Quando Dominus usa a Vontade Absoluta, o ambiente perde cor por alguns instantes. Objetos parecem obedecer a uma ordem não pronunciada, enquanto o brilho dourado de seus olhos se reflete em superfícies próximas como se a própria realidade estivesse olhando de volta.
+A proximidade da abertura pode provocar frio entrópico, uma distorção semelhante a uma lente gravitacional e decadência acelerada de objetos próximos. Esses efeitos variam com o uso e com a energia mobilizada; não constituem uma aura constante nem um poder separado do Abismo. A manifestação visual traduz a presença de uma estrutura extradimensional dentro de um corpo ainda humano.
