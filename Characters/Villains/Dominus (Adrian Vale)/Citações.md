@@ -8,4 +8,8 @@
 
 > “Passei a infância implorando por um milagre. Hoje, os milagres negociam comigo.”
 
-> “O preço do poder sempre chega. Eu apenas me recuso a deixar que outra pessoa escolha a moeda.”
+> “Não preciso roubar seu poder. Basta tomar o futuro em que você poderia usá-lo.”
+
+> “Uma vontade pode impor silêncio. Não pode transformar uma contradição em verdade.”
+
+> “Meu tio dizia que o poder cobra um preço. Ainda não sei se aquilo era um aviso ou um destino.”
