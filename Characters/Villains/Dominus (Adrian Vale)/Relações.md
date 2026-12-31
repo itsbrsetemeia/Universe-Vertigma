@@ -2,36 +2,32 @@
 
 ## Cebryn Aster — O Colecionador de Destinos
 
-Cebryn é o pactuante de Adrian e a presença que menos parece impressionada por Dominus. Os dois negociam como parceiros, mas cada conversa contém uma disputa sobre quem interpreta melhor o acordo. Adrian acredita que um contrato pode ser dominado; Cebryn representa o lembrete de que quem assina também passa a ser definido pelos termos. O preço e as cláusulas exatas do pacto continuam indefinidos.
+Cebryn é a entidade com quem Elias negociou o pacto que implantou o Abismo Interno em seu organismo. A riqueza e a influência de Dominus não impressionam o Colecionador como impressionariam um interlocutor comum. Elias acredita ter obtido poder em seus próprios termos, mas as intenções e cláusulas de Cebryn permanecem parcialmente ocultas. O preço já estabelecido é a erosão da memória afetiva e da saciedade biológica a cada uso do Abismo; não corresponde a uma cobrança da alma.
+
+## Vael'thura — O Eco do Vazio
+
+Vael'thura é a consciência formada pelo acúmulo de destinos apagados ou descartados por Cebryn, alojada na dobra extradimensional do Abismo Interno. Elias não compreende sua origem nem reconhece plenamente sua agência. Ouve sussurros e se refere à presença apenas como “A Fonte”, “Meu Cão de Guarda” ou “Meu Poder”, recusando-se a nomeá-la. Enquanto o Abismo está fechado, Vael'thura não pode sair por conta própria; sua saída exigiria que Elias desejasse abrir a dobra. A natureza última da consciência e suas intenções continuam sem decisão canônica.
 
 ## Aion — O Guardião do Fluxo
 
-Aion observa Dominus como uma anomalia que tenta converter possibilidades em propriedade. A entidade não intervém diretamente, mas acompanha o modo como o Roubo de Potencial interfere nos futuros de outras pessoas.
+Aion observa em Dominus uma anomalia ligada aos destinos apagados que se acumulam em Vael'thura e ao Abismo que os abriga. Essa atenção não deriva de um Roubo de Potencial, poder que não faz parte da ficha canônica atual, e não implica intervenção direta já ocorrida.
 
 ## Equinox e o Grande Desenho
 
-A expansão de Dominus pode atrair a atenção de Equinox se ameaçar o Grande Desenho. Essa possibilidade não equivale a uma intervenção já ocorrida: o grau de interesse, o momento e a resposta de Equinox permanecem condicionais à escala das ações de Adrian.
+As ações de Dominus só poderiam atrair a atenção de Equinox se ameaçassem o Grande Desenho. Interesse, resposta e eventual encontro permanecem condicionais; nenhum confronto é estabelecido por esta relação.
 
 ## O Pêndulo
 
-O Pêndulo representa para Dominus o perigo de permitir que o acaso preserve múltiplos futuros. Sua existência confronta a convicção de Adrian de que incerteza e escolha são fontes de sofrimento que precisam ser administradas.
+O Pêndulo representa uma contraposição temática à tentativa de Elias de eliminar a imprevisibilidade por meio do controle. A relação pode explorar concepções diferentes sobre acaso, equilíbrio e escolha, mas não pressupõe que os dois já tenham se encontrado ou entrado em conflito.
 
 ## Kael Solis — Wonder Boy
 
-Wonder Boy encarna aquilo que Adrian afirma proteger: uma criança com poder suficiente para mudar o mundo, mas que ainda acredita que o poder deve servir aos outros. Dominus tentará convencer Kael de que esperança sem controle é outra forma de abandono. O conflito entre ambos é também filosófico: tutela contra autonomia, segurança imposta contra confiança.
+Kael e Dominus podem se opor por suas visões de poder e responsabilidade: Elias tende a tratar pessoas como peças de um sistema a ser controlado, enquanto Kael representa uma perspectiva heroica orientada ao uso do poder em favor dos outros. Essa é uma conexão ideológica e potencial; nenhum confronto específico está estabelecido.
 
-## O tio de Adrian
+## A família de Elias
 
-Embora provavelmente morto, o tio permanece como a voz moral que Dominus mais deseja silenciar. Seu aviso sobre o preço do poder acompanha Adrian, mas não define o preço nem as cláusulas do pacto com Cebryn. O peso dessa relação está na pergunta que Adrian evita: quem paga pelas decisões tomadas em nome da proteção?
+O pai de Elias era alcoólatra e abusivo durante sua infância. A mãe sofria de uma doença terminal e passava longos períodos internada. O tio, profundamente religioso, foi a única figura adulta que demonstrou carinho e lhe deixou o aviso: “O preço do poder sempre chega. A diferença é quem estará vivo para pagá-lo.” A ficha não determina a situação atual ou o destino de nenhum dos três. As memórias sensoriais e os vínculos ligados às motivações de Elias podem se desgastar pelo custo do Abismo.
 
-## A mãe de Adrian
+## Pessoas alcançadas pelo poder e pela influência de Dominus
 
-A lembrança da mãe está ligada à culpa que Adrian carrega. Os detalhes da relação e os acontecimentos que formaram essa culpa não devem ser ampliados além do que a história já estabelece.
-
-## O Prisioneiro do Abismo
-
-A estrutura extradimensional implantada em Adrian abriga uma consciência ancestral, provisoriamente chamada O Prisioneiro do Abismo. Ela pode projetar tentáculos e interferir, mas sua natureza, passado, objetivos e limites ainda não estão definidos. Adrian não sabe que a presença tem uma vontade independente; por enquanto, a relação é assimétrica e inconsciente da parte dele.
-
-## Pessoas afetadas pelo Roubo de Potencial
-
-Cada potencial roubado liga Dominus a alguém cujo futuro foi reduzido sem consentimento. Mesmo quando Adrian as trata como fontes de possibilidades, as consequências mantêm essas pessoas como parte central do custo humano de seu projeto. As identidades e os destinos de vítimas específicas devem ser definidos apenas quando uma história as introduzir.
+A fortuna e a busca de controle de Elias podem conectá-lo a funcionários, parceiros de negócios, comunidades e pessoas afetadas por suas decisões. Doações a orfanatos integram sua tentativa de comprar uma narrativa pública de salvador e abafar os sussurros, não uma relação simples de caridade. Identidades, instituições e consequências específicas devem ser introduzidas em histórias futuras, sem presumir vítimas ou organizações ainda não estabelecidas.
