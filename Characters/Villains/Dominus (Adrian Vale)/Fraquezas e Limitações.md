@@ -1,9 +1,23 @@
 # Fraquezas e Limitações
 
-A principal fraqueza de Dominus é a insatisfação. Cada conquista revela uma nova camada de insuficiência, e sua evolução não preenche o vazio que o pacto apenas tornou mais poderoso. Ele confunde expansão com cura.
+A principal vulnerabilidade de Dominus é a insatisfação. Cada conquista revela uma nova camada de insuficiência; sua evolução amplia o que consegue fazer, mas não cura o medo de voltar a ser impotente. Ele confunde expansão com segurança e trata qualquer limite como algo que deve ser removido.
 
-O Roubo de Potencial também cria uma dívida. Cada futuro retirado de alguém permanece como um eco dentro dele. Ao absorver possibilidades demais, Dominus começa a experimentar vidas que nunca viveu: fracassos, famílias, arrependimentos e versões de si mesmo que escolheram permanecer humanas.
+## Limitações dos poderes
 
-A Vontade Absoluta depende de coerência interna. Quando Adrian precisa escolher entre proteger uma criança e preservar um projeto de dominação, sua convicção se divide. Nesses momentos, a realidade ao redor deixa de obedecer com precisão.
+O domínio evolutivo exige que Adrian sobreviva ao primeiro contato com uma ameaça. Ele pode aprender com danos e desafios, mas não prevê fenômenos inteiramente novos nem se adapta a tudo de forma instantânea. Adversários que variam as condições, agem em simultâneo ou não repetem o mesmo padrão podem impedir que ele transforme o confronto em uma sequência controlada de testes.
 
-O pacto também não é uma propriedade. Cebryn Aster conserva cláusulas que Adrian não conhece completamente. Se Dominus tenta transformar o mundo em uma ordem sem qualquer incerteza, o pacto pode interpretar essa vitória como o fim de sua própria necessidade e cobrar o preço prometido pelo tio: algo sempre estará vivo para pagar.
+O Roubo de Potencial cobra consequências das vítimas e deixa ecos das possibilidades não vividas dentro de Adrian. Esses ecos podem trazer experiências, arrependimentos e vidas que ele não escolheu. A quantidade que pode acumular e os limites exatos dessa capacidade permanecem em aberto; não se deve tratá-la como fonte infinita ou sem efeitos psicológicos.
+
+A Vontade Absoluta depende da coerência interna de Adrian. Quando seus valores entram em conflito — por exemplo, proteger uma criança ou preservar um projeto de dominação — sua convicção pode se dividir e a realidade deixa de responder com precisão. A aura também tem alcance limitado: pressiona mentes vulneráveis, mas não elimina a vontade de pessoas determinadas, treinadas ou protegidas.
+
+A regeneração adaptativa consome potencial roubado ou energia pactária. Ferimentos graves e recursos insuficientes podem reduzir sua capacidade de recuperação. Sua força transcendente e seu intelecto estratégico são formidáveis, mas não o tornam invulnerável, onisciente ou infalível.
+
+## O Abismo Interno
+
+O Abismo absorve matéria e energia sob condições e pode servir para armazenar, capturar ou aprisionar, mas suas condições operacionais, capacidade e regras de saída ainda não foram estabelecidas. A estrutura abriga uma consciência ancestral independente, provisoriamente chamada O Prisioneiro do Abismo, capaz de projetar tentáculos e interferir. Adrian não sabe que essa consciência existe como vontade própria e, portanto, não pode avaliar conscientemente todos os riscos que ela representa. A natureza, os objetivos, as limitações e a possibilidade de libertação da entidade permanecem decisões de cânone em aberto.
+
+## O pacto
+
+Cebryn Aster conserva termos que Adrian não conhece por completo. O preço, as cláusulas e as consequências específicas do pacto ainda não foram definidos; não se deve presumir que envolvam a alma, um pagamento automático ou qualquer moeda específica. O aviso do tio sobre o preço do poder é uma memória moral importante para Adrian, não uma confirmação dos termos do contrato.
+
+Não há uma única fraqueza que garanta a derrota de Dominus. Seus limites surgem da combinação entre recursos, coerência interna, riscos do Abismo e relações que ele tenta converter em propriedade; explorá-los pode criar oportunidades, mas não determina por si só o desfecho.
