@@ -1,43 +1,37 @@
 # História
 
-## Infância: o menino esquecido
+## Infância na Valáquia
 
-Adrian Vale nasceu em uma região pobre de uma cidade industrial de V-202. A infância foi marcada pela negligência, pela violência doméstica e pela ausência de estabilidade. Seu pai era alcoólatra e abusivo; sua mãe passava longos períodos hospitalizada por causa de uma doença terminal. Adrian também sofria humilhações e agressões na escola, enquanto aprendia a improvisar com os poucos recursos disponíveis.
+Elias Vance nasceu em uma região rural e pobre da Valáquia, na Romênia. Cresceu sob negligência e violência doméstica: o pai era alcoólatra e abusivo, enquanto a mãe, acometida por uma doença terminal, passava longos períodos internada. A instabilidade e a pobreza ensinaram Elias, ainda menino, que dependia de circunstâncias e pessoas que não podia controlar.
 
-A pobreza, por si só, não determinou quem Adrian se tornaria. O que o marcou foi observar que pessoas vulneráveis podiam continuar sofrendo sem que alguém tivesse poder ou disposição para interromper aquilo. Ele começou a associar segurança a controle e a acreditar que a bondade, sem força para agir, era insuficiente.
+A única figura adulta que lhe ofereceu afeto constante foi seu tio, profundamente religioso. Elias recorreu à fé e às preces, mas a realidade não mudou como esperava. A perda de sua fé não apagou o vínculo com o tio; transformou sua frustração em uma conclusão corrosiva: bondade e esperança não bastavam para impedir que alguém fosse esmagado pela própria impotência.
 
-## O tio e a perda da fé
+## O desejo de poder
 
-Seu tio foi a principal figura adulta a lhe oferecer carinho e estabilidade. Era profundamente religioso e ensinava honestidade, compaixão, perdão, esperança e perseverança. Adrian acreditava nessas lições e orava para que o pai parasse de beber, a mãe melhorasse e os outros garotos deixassem de persegui-lo.
-
-Quando as circunstâncias não mudaram, sua fé se desgastou. Em uma conversa com o tio, confessou que queria ser rico, forte e extraordinário — alguém que o mundo nunca tivesse visto — e que talvez quisesse ser maior que Deus, se Deus realmente existisse. O tio respondeu:
+Elias passou a desejar riqueza, força e poder em escala cada vez maior. Chegou a imaginar que poderia tornar-se maior que Deus — ou provar que não havia força superior a quem pudesse recorrer. Seu tio o advertiu:
 
 > **“O preço do poder sempre chega. A diferença é quem estará vivo para pagá-lo.”**
 
-Adrian nunca esqueceu essas palavras. O aviso não apagou o afeto pelo tio; tornou-se um desafio que ele passaria a interpretar à sua própria maneira.
+A frase permaneceu com Elias. Em vez de afastá-lo da ambição, tornou-se um aviso que ele acreditou poder compreender, negociar e sobreviver.
 
-## A ascensão de Magnus
+## Fortuna e influência
 
-Adulto, Adrian estudou, trabalhou e construiu oportunidades até se tornar um empresário extremamente bem-sucedido. Expandiu seus negócios, adquiriu influência e financiou iniciativas que tornaram sua presença indispensável em setores estratégicos. Sua fortuna e capacidade de negociação resolveram necessidades concretas, mas não lhe deram a sensação duradoura de segurança que procurava.
-
-Cada conquista produzia alívio por pouco tempo. Dinheiro deu lugar à influência; influência, à busca por controle; controle, à ambição por ultrapassar os limites humanos. Antes do pacto, Adrian adotou o codinome **Magnus** — uma identidade grandiosa escolhida antes de possuir poder sobrenatural.
+Já adulto, Elias construiu uma vasta fortuna e influência por meio de negócios, estratégia e controle de recursos. O sucesso material não encerrou sua busca: cada conquista apenas deslocava o limite seguinte. Possuir riqueza lhe deu alcance, mas não eliminou o medo de voltar a depender da vontade alheia. A ambição de poder extraordinário cresceu sobre essa insegurança, sem converter Elias em herói ou protetor desinteressado.
 
 ## Cebryn Aster e o pacto
 
-Cebryn Aster, O Colecionador de Destinos, surgiu quando Adrian acreditava ter controlado quase todas as variáveis de sua vida. Cebryn não se impressionou com sua riqueza nem o chamou de gênio. Perguntou apenas: **“E agora?”** A pergunta expôs o limite que Adrian não conseguia superar: possuir coisas não lhe dizia quem ele era.
+Em algum momento de sua ascensão, Elias encontrou Cebryn Aster, O Colecionador de Destinos. Elias aceitou pactuar com ele e tornou-se um **Transcendente Pactário**, um híbrido dimensional. O pacto implantou em seu corpo o **Abismo Interno**, uma dobra extradimensional ancorada na região abdominal.
 
-Cebryn ofereceu a possibilidade de ultrapassar os limites da existência humana. Adrian aceitou negociar. O pacto o transformou em um **Transcendente Pactário** e implantou em seu organismo uma estrutura extradimensional: o **Abismo Interno**.
+A estrutura é descrita, na pseudociência própria de Vertigma, como uma dobra de Calabi–Yau. Não é um fenômeno de física real: é um mecanismo ficcional ligado ao pacto, capaz de absorver e armazenar matéria e energia, aprisionar seres e alimentar as habilidades de Dominus.
 
-O preço exato, as cláusulas completas e as condições finais do pacto permanecem desconhecidos. A frase do tio sobre o preço do poder funciona como prenúncio, não como revelação do pagamento; não está estabelecido que Cebryn tenha exigido a alma de Adrian.
+O preço real é cobrado a cada uso do Abismo: a erosão progressiva da memória afetiva e da saciedade biológica. Memórias sensoriais e vínculos ligados às razões pelas quais Elias buscou poder se desgastam. Não se trata de um pagamento estabelecido em almas. A extensão exata de outras cláusulas e as intenções completas de Cebryn permanecem ocultas.
 
-## O segredo no interior do Abismo
+## A consciência no Abismo
 
-O Abismo Interno permite armazenar matéria e energia, capturar certos ataques e aprisionar seres. Porém, a estrutura também contém uma consciência ancestral extradimensional, designada provisoriamente como **O Prisioneiro do Abismo**. Essa presença não é plenamente obediente e pode manifestar tentáculos ou interferir em momentos específicos.
+No interior da dobra está Vael'thura — **O Eco do Vazio**, consciência composta pelo acúmulo de destinos apagados ou descartados por Cebryn. Elias ouve sussurros e se refere à presença apenas por designações genéricas, como “A Fonte”, “Meu Cão de Guarda” ou “Meu Poder”. Ele não compreende sua origem e recusa-se a nomeá-la como indivíduo.
 
-Adrian acredita estar usando o Abismo como extensão de seu poder. Por enquanto, não sabe que existe uma vontade independente dentro dele. Quando — ou se — descobrir a verdade, e o que tentará fazer com a entidade, permanece em aberto.
+Enquanto o Abismo permanece fechado, Vael'thura não pode escapar por conta própria; a saída depende de Elias desejar abri-lo. A natureza da agência da entidade — trágica, predatória ou metafísica/ambígua — continua em aberto, assim como qualquer reconhecimento, confronto ou tentativa de libertação. Esses são caminhos possíveis para histórias futuras, não acontecimentos já consumados.
 
 ## Dominus
 
-O pacto não eliminou a carência de Adrian: amplificou sua capacidade de impor a própria vontade sem curar a ferida que a alimenta. Sob o nome **Dominus**, ele passou a buscar uma ordem em que ninguém pudesse ser abandonado à impotência — desde que ninguém pudesse desafiar o controle que ele considera necessário.
-
-Sua tragédia não está apenas em ter sofrido, mas em ter escolhido transformar o medo de que outros sofram em justificativa para decidir por todos. Ele se tornou mais poderoso sem deixar de ser o menino que teme voltar à casa onde tudo podia ser quebrado, menos a impotência.
+Sob o nome **Dominus**, Elias exerce poder a partir da fortuna que construiu e das capacidades do Abismo. A busca que começou como reação à impotência tornou-se uma fome estrutural: a cada uso, o poder amplia sua capacidade de agir enquanto corrói memórias afetivas e a própria saciedade que o movia. Seu conflito central não é uma cruzada heroica, mas a tentativa de nunca mais estar à mercê de qualquer força — mesmo quando essa tentativa o prende àquilo que não entende.
