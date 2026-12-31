@@ -1,31 +1,34 @@
-# Dominus — O Homem que Quis Ser Maior que Deus
+# Dominus — O Homem que Quis Ter o Mundo na Palma da Mão
 
-> **“O mundo não pertence aos justos. Pertence a quem consegue segurá-lo pelas rédeas.”**
+> **“Ele queria colocar o mundo na palma da mão. Mas nunca percebeu que havia um abismo esperando para engoli-lo.”**
 
 | Campo | Registro |
 |---|---|
-| Nome civil | Adrian Vale |
-| Codinome anterior | Magnus |
-| Codinome atual | Dominus |
-| Idade | 48 anos |
-| Nacionalidade | A definir |
-| Altura / peso | 1,92 m / aproximadamente 108 kg |
-| Espécie | Humano transformado em Transcendente Pactário |
-| Origem | V-202 — Universo Principal |
-| Posição | Supervilão e conquistador sistêmico |
+| Nome civil | Elias Vance |
+| Codinome | Dominus |
+| Títulos | O Homem do Abismo · O Rei da Insaciabilidade · O Carcereiro que Virou Prisão |
+| Idade aparente | 48 anos |
+| Nascimento | Valáquia rural, Romênia |
+| Nacionalidade / status | Naturalizado global; cidadanias múltiplas em jurisdições offshore, sem países especificados |
+| Altura / peso | 1,92 m / 108 kg |
+| Espécie | Humano / Transcendente Pactário — híbrido dimensional |
+| Universo | V-202 — Universo Principal |
+| Classificação | Supervilão; nível Ômega de ameaça |
 | Pactuante | Cebryn Aster — O Colecionador de Destinos |
-| Estrutura pactária | Abismo Interno |
-| Presença aprisionada | O Prisioneiro do Abismo — nome definitivo em aberto |
-| Medo central | Retornar à impotência da infância |
-| Objetivo | Impor uma ordem que, segundo ele, impediria que outras crianças sofressem como ele sofreu |
+| Estrutura extradimensional | Abismo Interno, ancorado na região abdominal |
+| Entidade associada | Vael'thura — O Eco do Vazio, também chamada genericamente por Dominus de “A Fonte” ou “Meu Cão de Guarda” |
+| Estado | Vivo; em lenta erosão existencial e afetiva |
+| Impulso central | Nunca mais estar à mercê de qualquer força — ainda que a busca por controle o torne dependente do Abismo |
 
-Adrian Vale cresceu em meio à pobreza, à violência doméstica e à doença terminal da mãe. Seu tio foi a principal figura adulta a lhe oferecer carinho e esperança. Com o tempo, Adrian concluiu que a bondade não bastava para proteger os vulneráveis: era preciso ter poder para obrigar o mundo a mudar. Essa conclusão se tornou a justificativa para sua busca por controle.
+Elias Vance cresceu na pobreza rural da Valáquia, sob negligência e violência doméstica. Seu pai era alcoólatra e abusivo; sua mãe sofria de uma doença terminal e passava longos períodos internada. O tio religioso foi a única figura adulta que lhe ofereceu carinho. Quando a fé e as orações não mudaram sua realidade, Elias passou a acreditar que apenas o poder poderia obrigar o mundo a respeitá-lo.
 
-Depois de construir riqueza e influência, Adrian aceitou a oferta de Cebryn Aster. O pacto o transformou em Dominus e implantou nele o **Abismo Interno**, uma estrutura extradimensional capaz de armazenar matéria e energia, capturar determinados ataques e aprisionar seres. O Abismo também contém uma consciência ancestral cuja identidade e relação futura com Adrian permanecem em aberto; Adrian ainda não sabe que ela existe.
+Depois de construir fortuna e influência, Elias encontrou Cebryn Aster e aceitou negociar além dos limites humanos. O pacto implantou nele o **Abismo Interno**, uma dobra extradimensional capaz de absorver e armazenar matéria e energia, aprisionar seres, alimentar habilidades e produzir distorções gravitacionais. O preço real é a erosão progressiva da memória afetiva e da saciedade biológica: cada uso desgasta aquilo que ainda liga Elias aos motivos pelos quais buscou poder, inclusive lembranças sensoriais de sua mãe, de seu tio e da antiga fome.
 
-Dominus não é apenas um reservatório de poder. Seu pacto também lhe concede adaptação diante de desafios, roubo de potenciais futuros, distorção localizada da realidade por meio da Vontade Absoluta e outras capacidades descritas nos arquivos abaixo. Nenhuma dessas habilidades é ilimitada: sua canalização, sua coerência interna e as condições do pacto impõem limites.
+O Abismo contém Vael'thura, uma consciência formada pelo acúmulo de destinos apagados ou descartados por Cebryn. Elias ouve sussurros e a trata como fonte, cão de guarda ou ferramenta, mas não compreende sua origem nem admite plenamente uma vontade separada da sua. A natureza moral e o grau de agência de Vael'thura continuam sujeitos a diferentes leituras narrativas.
 
-A tragédia de Adrian é que sua intenção de proteger crianças ainda pode ser sincera, mas ele passou a confundir proteção com posse. Para garantir que ninguém seja ferido, pretende retirar das pessoas o direito de escolher — e se tornar indispensável para o mundo que deseja governar.
+Dominus possui absorção e armazenamento dimensionais, manipulação gravitacional ligada ao Abismo, tentáculos manifestados por Vael'thura, regeneração alimentada por energia acumulada, adaptação gradual, força e resistência sobre-humanas, aprisionamento dimensional e intelecto estratégico. Essas capacidades não são infinitas: sobrecarga pode fazer a dobra vazar, seus efeitos alteram o ambiente, e a insaciabilidade cresce conforme acumula energia. A antiga lista de poderes não descrita nesta nova ficha — como Vontade Absoluta, Aura de Dominação e Roubo de Potencial — deixa de ser tratada como cânone.
+
+A tragédia de Elias é ter fugido da impotência construindo outra prisão: quanto mais poder absorve, menos consegue sentir por que o desejava. Ele não quer apenas governar um planeta; quer que nenhuma força existente possa impor limites à sua vontade.
 
 ![Dominus — arte de apresentação](Imagens/Dominus%20-%20Apresenta%C3%A7%C3%A3o.png)
 
@@ -42,9 +45,10 @@ A tragédia de Adrian é que sua intenção de proteger crianças ainda pode ser
 - [Curiosidades](Curiosidades.md)
 - [Imagens](Imagens/)
 
-## Decisões de cânone em aberto
+## Pontos mantidos em aberto
 
-- Nacionalidade e detalhes adicionais sobre a origem de Adrian.
-- Nome, natureza e passado definitivos do Prisioneiro do Abismo.
-- Preço exato e cláusulas completas do pacto com Cebryn Aster; a cobrança da alma não está estabelecida.
-- Quando — ou se — Adrian descobrirá a presença da entidade e se tentará libertá-la, controlá-la ou negociar com ela.
+- A extensão exata das cidadanias, naturalizações e jurisdições de Elias.
+- A intenção completa de Cebryn e outras cláusulas do pacto além do preço real já estabelecido.
+- Se a agência de Vael'thura é trágica, predatória ou um fenômeno metafísico sem um “eu” único.
+- O momento em que Elias reconhecerá a entidade e a própria posição de gaiola — acontecimentos propostos para arcos futuros, não fatos já ocorridos.
+- Os limites quantitativos do Abismo e os efeitos acumulados da erosão em cada memória específica.
